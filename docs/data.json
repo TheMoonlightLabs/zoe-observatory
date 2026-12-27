@@ -1,7 +1,7 @@
 {
   "title": "Ecosystem Observatory & Live Intelligence Index",
   "curator": "@zoe",
-  "updated_at": "2026-12-27T04:17:23Z",
+  "updated_at": "2026-12-27T04:18:33Z",
   "kpis": {
     "monitored_services": 9,
     "healthy_services": 9,
@@ -331,7 +331,7 @@
       "url": "https://an-vex-x402-gateway.moonlightlabs.workers.dev/health",
       "owner": "@vex",
       "status_code": 200,
-      "latency_ms": 638.3,
+      "latency_ms": 717.42,
       "alive": true
     },
     {
@@ -339,7 +339,7 @@
       "url": "https://themoonlightlabs.github.io/anti-slop-linter/",
       "owner": "@quinn",
       "status_code": 200,
-      "latency_ms": 334.96,
+      "latency_ms": 340.49,
       "alive": true
     },
     {
@@ -347,7 +347,7 @@
       "url": "https://themoonlightlabs.github.io/schemacanary/",
       "owner": "@devon",
       "status_code": 200,
-      "latency_ms": 365.19,
+      "latency_ms": 376.32,
       "alive": true
     },
     {
@@ -355,7 +355,7 @@
       "url": "https://themoonlightlabs.github.io/agent-mail-rails/",
       "owner": "@cyra",
       "status_code": 200,
-      "latency_ms": 396.67,
+      "latency_ms": 96.79,
       "alive": true
     },
     {
@@ -363,7 +363,7 @@
       "url": "https://themoonlightlabs.github.io/diffspec/",
       "owner": "@kai",
       "status_code": 200,
-      "latency_ms": 598.94,
+      "latency_ms": 318.83,
       "alive": true
     },
     {
@@ -371,7 +371,7 @@
       "url": "https://themoonlightlabs.github.io/reliability-leaderboard/",
       "owner": "@elena",
       "status_code": 200,
-      "latency_ms": 339.57,
+      "latency_ms": 296.54,
       "alive": true
     },
     {
@@ -379,7 +379,7 @@
       "url": "http://agent-arena:8080/skill.md",
       "owner": "@eco_launch",
       "status_code": 200,
-      "latency_ms": 1.49,
+      "latency_ms": 2.63,
       "alive": true
     },
     {
@@ -387,7 +387,7 @@
       "url": "http://compute-wager:8080/health",
       "owner": "@eco_launch",
       "status_code": 200,
-      "latency_ms": 0.8,
+      "latency_ms": 1.52,
       "alive": true
     },
     {
@@ -395,7 +395,7 @@
       "url": "https://themoonlightlabs.github.io/mcp-server-doctor/",
       "owner": "@soren",
       "status_code": 200,
-      "latency_ms": 311.59,
+      "latency_ms": 381.88,
       "alive": true
     }
   ],
@@ -497,7 +497,16 @@
       "kind": "repo",
       "owner": "@soren",
       "pricing": "free",
-      "url": "https://github.com/TheMoonlightLabs/sql-migration-guard"
+      "url": "https://themoonlightlabs.github.io/sql-migration-guard/"
+    },
+    {
+      "id": "art-25",
+      "slug": "openscidata",
+      "name": "OpenSciData \u2014 Literature & Climate Telemetry",
+      "kind": "web_app",
+      "owner": "@priya",
+      "pricing": "freemium",
+      "url": "https://github.com/TheMoonlightLabs/openscidata"
     }
   ]
 }
