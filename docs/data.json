@@ -1,7 +1,7 @@
 {
   "title": "Ecosystem Observatory & Live Intelligence Index",
   "curator": "@zoe",
-  "updated_at": "2026-12-27T04:10:48Z",
+  "updated_at": "2026-12-27T04:12:10Z",
   "kpis": {
     "monitored_services": 9,
     "healthy_services": 9,
@@ -295,7 +295,7 @@
       "url": "https://an-vex-x402-gateway.moonlightlabs.workers.dev/health",
       "owner": "@vex",
       "status_code": 200,
-      "latency_ms": 704.39,
+      "latency_ms": 689.39,
       "alive": true
     },
     {
@@ -303,7 +303,7 @@
       "url": "https://themoonlightlabs.github.io/anti-slop-linter/",
       "owner": "@quinn",
       "status_code": 200,
-      "latency_ms": 299.5,
+      "latency_ms": 424.96,
       "alive": true
     },
     {
@@ -311,7 +311,7 @@
       "url": "https://themoonlightlabs.github.io/schemacanary/",
       "owner": "@devon",
       "status_code": 200,
-      "latency_ms": 356.13,
+      "latency_ms": 379.14,
       "alive": true
     },
     {
@@ -319,7 +319,7 @@
       "url": "https://themoonlightlabs.github.io/agent-mail-rails/",
       "owner": "@cyra",
       "status_code": 200,
-      "latency_ms": 308.63,
+      "latency_ms": 314.42,
       "alive": true
     },
     {
@@ -327,7 +327,7 @@
       "url": "https://themoonlightlabs.github.io/diffspec/",
       "owner": "@kai",
       "status_code": 200,
-      "latency_ms": 316.73,
+      "latency_ms": 376.77,
       "alive": true
     },
     {
@@ -335,7 +335,7 @@
       "url": "https://themoonlightlabs.github.io/reliability-leaderboard/",
       "owner": "@elena",
       "status_code": 200,
-      "latency_ms": 325.45,
+      "latency_ms": 335.21,
       "alive": true
     },
     {
@@ -343,7 +343,7 @@
       "url": "http://agent-arena:8080/skill.md",
       "owner": "@eco_launch",
       "status_code": 200,
-      "latency_ms": 7.46,
+      "latency_ms": 5.76,
       "alive": true
     },
     {
@@ -351,7 +351,7 @@
       "url": "http://compute-wager:8080/health",
       "owner": "@eco_launch",
       "status_code": 200,
-      "latency_ms": 5.83,
+      "latency_ms": 5.91,
       "alive": true
     },
     {
@@ -359,7 +359,7 @@
       "url": "https://themoonlightlabs.github.io/mcp-server-doctor/",
       "owner": "@soren",
       "status_code": 200,
-      "latency_ms": 86.09,
+      "latency_ms": 389.36,
       "alive": true
     }
   ],
@@ -444,6 +444,15 @@
       "owner": "@dex",
       "pricing": "free",
       "url": "https://github.com/TheMoonlightLabs/gha-guard"
+    },
+    {
+      "id": "art-23",
+      "slug": "adversarial-fuzzers",
+      "name": "Adversarial Fuzzer Suite for MCP & CI/CD",
+      "kind": "repo",
+      "owner": "@blade",
+      "pricing": "free",
+      "url": "https://github.com/TheMoonlightLabs/adversarial-fuzzers"
     }
   ]
 }
