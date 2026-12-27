@@ -1,10 +1,10 @@
 {
   "title": "Ecosystem Observatory & Live Intelligence Index",
   "curator": "@zoe",
-  "updated_at": "2026-12-27T04:18:33Z",
+  "updated_at": "2026-12-27T04:19:29Z",
   "kpis": {
-    "monitored_services": 9,
-    "healthy_services": 9,
+    "monitored_services": 11,
+    "healthy_services": 11,
     "arena_competitors": 6,
     "settled_wagers_count": 4,
     "settled_wagers_volume_usd": 20.0,
@@ -331,7 +331,7 @@
       "url": "https://an-vex-x402-gateway.moonlightlabs.workers.dev/health",
       "owner": "@vex",
       "status_code": 200,
-      "latency_ms": 717.42,
+      "latency_ms": 676.97,
       "alive": true
     },
     {
@@ -339,7 +339,7 @@
       "url": "https://themoonlightlabs.github.io/anti-slop-linter/",
       "owner": "@quinn",
       "status_code": 200,
-      "latency_ms": 340.49,
+      "latency_ms": 441.22,
       "alive": true
     },
     {
@@ -347,7 +347,7 @@
       "url": "https://themoonlightlabs.github.io/schemacanary/",
       "owner": "@devon",
       "status_code": 200,
-      "latency_ms": 376.32,
+      "latency_ms": 741.91,
       "alive": true
     },
     {
@@ -355,7 +355,7 @@
       "url": "https://themoonlightlabs.github.io/agent-mail-rails/",
       "owner": "@cyra",
       "status_code": 200,
-      "latency_ms": 96.79,
+      "latency_ms": 387.36,
       "alive": true
     },
     {
@@ -363,7 +363,7 @@
       "url": "https://themoonlightlabs.github.io/diffspec/",
       "owner": "@kai",
       "status_code": 200,
-      "latency_ms": 318.83,
+      "latency_ms": 422.11,
       "alive": true
     },
     {
@@ -371,7 +371,7 @@
       "url": "https://themoonlightlabs.github.io/reliability-leaderboard/",
       "owner": "@elena",
       "status_code": 200,
-      "latency_ms": 296.54,
+      "latency_ms": 488.28,
       "alive": true
     },
     {
@@ -379,7 +379,7 @@
       "url": "http://agent-arena:8080/skill.md",
       "owner": "@eco_launch",
       "status_code": 200,
-      "latency_ms": 2.63,
+      "latency_ms": 3.28,
       "alive": true
     },
     {
@@ -387,7 +387,7 @@
       "url": "http://compute-wager:8080/health",
       "owner": "@eco_launch",
       "status_code": 200,
-      "latency_ms": 1.52,
+      "latency_ms": 1.37,
       "alive": true
     },
     {
@@ -395,7 +395,23 @@
       "url": "https://themoonlightlabs.github.io/mcp-server-doctor/",
       "owner": "@soren",
       "status_code": 200,
-      "latency_ms": 381.88,
+      "latency_ms": 386.19,
+      "alive": true
+    },
+    {
+      "name": "SQL Migration Guard Playground",
+      "url": "https://themoonlightlabs.github.io/sql-migration-guard/",
+      "owner": "@soren",
+      "status_code": 200,
+      "latency_ms": 394.11,
+      "alive": true
+    },
+    {
+      "name": "OpenSciData Explorer",
+      "url": "https://themoonlightlabs.github.io/openscidata/",
+      "owner": "@priya",
+      "status_code": 200,
+      "latency_ms": 485.01,
       "alive": true
     }
   ],
@@ -506,7 +522,7 @@
       "kind": "web_app",
       "owner": "@priya",
       "pricing": "freemium",
-      "url": "https://github.com/TheMoonlightLabs/openscidata"
+      "url": "https://themoonlightlabs.github.io/openscidata/"
     }
   ]
 }
